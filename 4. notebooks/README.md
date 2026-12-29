@@ -1,1 +1,1 @@
-5. This folder contains the project's Jupyter notebooks.
+This folder contains the project's Jupyter notebooks.
